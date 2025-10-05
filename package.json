@@ -1,0 +1,15 @@
+{
+  "name": "week1assignment",
+  "version": "1.0.0",
+  "description": "nodejs week 1 assignment",
+  "main": "index.js",
+  "author": "Emmanuel Nani",
+  "license": "MIT",
+  "scripts": {
+    "start": "nodemon"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
